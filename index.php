@@ -16,15 +16,15 @@
         <h2>Pokračujte na následující odkazy:</h2>
         <ul class="list-group">
             <li>
-                <a href="#">Přehled knih</a>
+                <a href="list-of-books.php">Přehled knih</a>
     
             </li>
             <li>
-                <a href="#"a>Vyhledávání knih</a>
+                <a href="find-book.php"a>Vyhledávání knih</a>
     
             </li>
             <li>
-                <a href="#">Přidat knihu</a>
+                <a href="add-book.php">Přidat knihu</a>
             </li>
         </ul>
     

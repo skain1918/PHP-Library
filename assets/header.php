@@ -25,10 +25,10 @@
                   <a class="nav-link" href="./list-of-books.php">Přehled knih</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Vyhledávání knih</a>
+                  <a class="nav-link" href="./find-books.php">Vyhledávání knih</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Přidat knihu</a>
+                  <a class="nav-link" href="./add-book.php">Přidat knihu</a>
                 </li>
               </ul>
             </div>
