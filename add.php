@@ -17,7 +17,7 @@ if (mysqli_query(
         addslashes($_POST['desription']) . "')"
 )) {
     require './assets/url.php';
-    redirectUrl('/PHP/exercise/list-of-books.php');
+    redirectUrl('/projects/PHP_exercise/list-of-books.php');
 } else {
     echo "NELZE PROVEST DOTAZ. " . mysqli_error($database);
 }

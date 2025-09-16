@@ -36,7 +36,7 @@ if($_POST){
         }
         mysqli_query($database, 'SET NAMES "utf8"');
         $sql = "SELECT * FROM books WHERE INSTR(first_name, '" . addslashes($_POST['first-name']) . "') >0 OR
-        INSTR(second_name, '" . addslashes($_POST['first-name']) . "') >0 OR
+        INSTR(second_name, '" . addslashes($_POST['second-name']) . "') >0 OR
         INSTR(isbn, '" . addslashes($_POST['isbn']) . "') >0 OR
         INSTR(title, '" . addslashes($_POST['title']) . "')";
         if (!($result = mysqli_query(

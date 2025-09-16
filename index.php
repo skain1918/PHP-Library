@@ -20,7 +20,7 @@
     
             </li>
             <li>
-                <a href="find-book.php"a>Vyhledávání knih</a>
+                <a href="find-books.php"a>Vyhledávání knih</a>
     
             </li>
             <li>
